@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f9099b388ac5bc52df8b6ebed493802d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position: fixed; bottom: 30px; left: 30px; z-index: 1000; background: white; padding: 12px; border: 1px solid #ccc;">Debris Trajectory Map</div>
+    
+            <div class="folium-map" id="map_f9099b388ac5bc52df8b6ebed493802d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f9099b388ac5bc52df8b6ebed493802d = L.map(
+                "map_f9099b388ac5bc52df8b6ebed493802d",
+                {
+                    center: [5.0, 108.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e833ed80cd814c31c31165ee6e64e91b = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e833ed80cd814c31c31165ee6e64e91b.addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+            var circle_marker_d224bfd34ebf322f336727cd9f65a1c8 = L.circleMarker(
+                [15.874962148634147, 108.47609251178454],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_7d3c4cdae6d22382ebfef5fa9179c7c0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cebfc6320d3c6809674d6aa7994bb5f1 = $(`<div id="html_cebfc6320d3c6809674d6aa7994bb5f1" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.8750, 108.4761<br>River: 41295526<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_7d3c4cdae6d22382ebfef5fa9179c7c0.setContent(html_cebfc6320d3c6809674d6aa7994bb5f1);
+            
+        
+
+        circle_marker_d224bfd34ebf322f336727cd9f65a1c8.bindPopup(popup_7d3c4cdae6d22382ebfef5fa9179c7c0)
+        ;
+
+        
+    
+    
+            var circle_marker_484888232b50f7ec3a34502a4c880564 = L.circleMarker(
+                [16.026481950846517, 108.5305603445163],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_d16c9f62c91113f01cdc341bf9506e28 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_153c9dba3c6ab8b01521c6e0ecf6993d = $(`<div id="html_153c9dba3c6ab8b01521c6e0ecf6993d" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 16.0265, 108.5306<br>River: 41294468<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_d16c9f62c91113f01cdc341bf9506e28.setContent(html_153c9dba3c6ab8b01521c6e0ecf6993d);
+            
+        
+
+        circle_marker_484888232b50f7ec3a34502a4c880564.bindPopup(popup_d16c9f62c91113f01cdc341bf9506e28)
+        ;
+
+        
+    
+    
+            var circle_marker_d1cbef34b107ffdcee8ce896ac472dfa = L.circleMarker(
+                [15.796303090284255, 108.49660342191967],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_9c0505a9ceb169f45a51467c5769ab15 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ea3aa73852183b7aed3f0c0926792b70 = $(`<div id="html_ea3aa73852183b7aed3f0c0926792b70" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.7963, 108.4966<br>River: 41295620<br>Dist: 10.9 km<br>Time: 0.1-0.3 days</div>`)[0];
+                popup_9c0505a9ceb169f45a51467c5769ab15.setContent(html_ea3aa73852183b7aed3f0c0926792b70);
+            
+        
+
+        circle_marker_d1cbef34b107ffdcee8ce896ac472dfa.bindPopup(popup_9c0505a9ceb169f45a51467c5769ab15)
+        ;
+
+        
+    
+    
+            var circle_marker_6db22804031f7b6f152a1a29bbaadfbe = L.circleMarker(
+                [15.8259027990825, 108.5391236941203],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_183866848f4f14cc947dc099ed62cee5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3416a669038afa06d75b232d0f37aa01 = $(`<div id="html_3416a669038afa06d75b232d0f37aa01" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.8259, 108.5391<br>River: 41295620<br>Dist: 10.9 km<br>Time: 0.1-0.3 days</div>`)[0];
+                popup_183866848f4f14cc947dc099ed62cee5.setContent(html_3416a669038afa06d75b232d0f37aa01);
+            
+        
+
+        circle_marker_6db22804031f7b6f152a1a29bbaadfbe.bindPopup(popup_183866848f4f14cc947dc099ed62cee5)
+        ;
+
+        
+    
+    
+            var circle_marker_5f29439e1c676ca1e49fc420a9696629 = L.circleMarker(
+                [15.701928730260258, 108.57285236797966],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_9532c51af1e7084577e3924986a7331f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_800c65ace41bad2fa6785d3cecefe99d = $(`<div id="html_800c65ace41bad2fa6785d3cecefe99d" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.7019, 108.5729<br>River: 41299665<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_9532c51af1e7084577e3924986a7331f.setContent(html_800c65ace41bad2fa6785d3cecefe99d);
+            
+        
+
+        circle_marker_5f29439e1c676ca1e49fc420a9696629.bindPopup(popup_9532c51af1e7084577e3924986a7331f)
+        ;
+
+        
+    
+    
+            var circle_marker_e8f39c56a8fc5aa8d4e566b836722250 = L.circleMarker(
+                [15.809035087640181, 108.66213343704798],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_5fdf4eaa113b4526e2aaa51c24128d09 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c830e5377e95bdf1cf4ae89d0c76b5c8 = $(`<div id="html_c830e5377e95bdf1cf4ae89d0c76b5c8" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.8090, 108.6621<br>River: 41299665<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_5fdf4eaa113b4526e2aaa51c24128d09.setContent(html_c830e5377e95bdf1cf4ae89d0c76b5c8);
+            
+        
+
+        circle_marker_e8f39c56a8fc5aa8d4e566b836722250.bindPopup(popup_5fdf4eaa113b4526e2aaa51c24128d09)
+        ;
+
+        
+    
+    
+            var circle_marker_3dad73f3da8912092c385643bacf04ee = L.circleMarker(
+                [15.737964006387177, 108.66738090232907],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_7211c0ec8bb3d5381fbb39573ebc1eab = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6e9c078fb5b713b565c8cd080399955d = $(`<div id="html_6e9c078fb5b713b565c8cd080399955d" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.7380, 108.6674<br>River: 41299665<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_7211c0ec8bb3d5381fbb39573ebc1eab.setContent(html_6e9c078fb5b713b565c8cd080399955d);
+            
+        
+
+        circle_marker_3dad73f3da8912092c385643bacf04ee.bindPopup(popup_7211c0ec8bb3d5381fbb39573ebc1eab)
+        ;
+
+        
+    
+    
+            var circle_marker_290c5c2c6c904b65c3cb50dec3582197 = L.circleMarker(
+                [15.866607600928491, 108.72632131785984],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_52e32e581ae96043d1a2dee43f8685c7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_99891b1909cdcd41dbb4efc9eb069e09 = $(`<div id="html_99891b1909cdcd41dbb4efc9eb069e09" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.8666, 108.7263<br>River: 41299665<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_52e32e581ae96043d1a2dee43f8685c7.setContent(html_99891b1909cdcd41dbb4efc9eb069e09);
+            
+        
+
+        circle_marker_290c5c2c6c904b65c3cb50dec3582197.bindPopup(popup_52e32e581ae96043d1a2dee43f8685c7)
+        ;
+
+        
+    
+    
+            var circle_marker_68124fe941454760c185be481e0b9cea = L.circleMarker(
+                [15.974162642509016, 108.5075706026682],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_837f4d7e5c0e0211e6f6ca0973f453f3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b2fcec1cf540cc342015c921be9b91db = $(`<div id="html_b2fcec1cf540cc342015c921be9b91db" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.9742, 108.5076<br>River: 41294468<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_837f4d7e5c0e0211e6f6ca0973f453f3.setContent(html_b2fcec1cf540cc342015c921be9b91db);
+            
+        
+
+        circle_marker_68124fe941454760c185be481e0b9cea.bindPopup(popup_837f4d7e5c0e0211e6f6ca0973f453f3)
+        ;
+
+        
+    
+    
+            var circle_marker_ebe9600732610b92f46313b8446c7cee = L.circleMarker(
+                [15.919594986708576, 108.41022188905242],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_ffa186575b6774c44fe9d303565e4c4a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9b1be37f271124872388a6d1c3b8d19e = $(`<div id="html_9b1be37f271124872388a6d1c3b8d19e" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.9196, 108.4102<br>River: 41294468<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_ffa186575b6774c44fe9d303565e4c4a.setContent(html_9b1be37f271124872388a6d1c3b8d19e);
+            
+        
+
+        circle_marker_ebe9600732610b92f46313b8446c7cee.bindPopup(popup_ffa186575b6774c44fe9d303565e4c4a)
+        ;
+
+        
+    
+    
+            var circle_marker_394ad463072095d1fdc83dee27a767db = L.circleMarker(
+                [15.916536087999864, 108.6082862944834],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_013dd88136b3883ee76e7f9a3e2af7d2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d499bc58411d7a137c2ae1bf3b8ff34c = $(`<div id="html_d499bc58411d7a137c2ae1bf3b8ff34c" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.9165, 108.6083<br>River: 41295620<br>Dist: 10.9 km<br>Time: 0.1-0.3 days</div>`)[0];
+                popup_013dd88136b3883ee76e7f9a3e2af7d2.setContent(html_d499bc58411d7a137c2ae1bf3b8ff34c);
+            
+        
+
+        circle_marker_394ad463072095d1fdc83dee27a767db.bindPopup(popup_013dd88136b3883ee76e7f9a3e2af7d2)
+        ;
+
+        
+    
+    
+            var circle_marker_9cb27e3e9c5fcdd1531169bfbd184df2 = L.circleMarker(
+                [15.876308508331944, 108.41326911897774],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_3e651a7ef4c34cb98d4bdf7f8099149c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c4ae6c38bd80e059acbfeca1b023092e = $(`<div id="html_c4ae6c38bd80e059acbfeca1b023092e" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.8763, 108.4133<br>River: 41295526<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_3e651a7ef4c34cb98d4bdf7f8099149c.setContent(html_c4ae6c38bd80e059acbfeca1b023092e);
+            
+        
+
+        circle_marker_9cb27e3e9c5fcdd1531169bfbd184df2.bindPopup(popup_3e651a7ef4c34cb98d4bdf7f8099149c)
+        ;
+
+        
+    
+    
+            var circle_marker_9311c11e0d47a5851a5bc4c60f6fe861 = L.circleMarker(
+                [15.921375912165965, 108.43450643128668],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_34b33e70a3e2b0f0d58e0363467a541d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3d3a0292a7ed5b0c058173697ed5402d = $(`<div id="html_3d3a0292a7ed5b0c058173697ed5402d" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.9214, 108.4345<br>River: 41295526<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_34b33e70a3e2b0f0d58e0363467a541d.setContent(html_3d3a0292a7ed5b0c058173697ed5402d);
+            
+        
+
+        circle_marker_9311c11e0d47a5851a5bc4c60f6fe861.bindPopup(popup_34b33e70a3e2b0f0d58e0363467a541d)
+        ;
+
+        
+    
+    
+            var circle_marker_b8773d9c4c111b0f6b419c4eba3a4043 = L.circleMarker(
+                [15.9258388200992, 108.47257769915643],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_f54868e3c4578d30d6a90f5729c4b155 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_efcd681fa71d9ca107984932ac0c42c0 = $(`<div id="html_efcd681fa71d9ca107984932ac0c42c0" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.9258, 108.4726<br>River: 41295526<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_f54868e3c4578d30d6a90f5729c4b155.setContent(html_efcd681fa71d9ca107984932ac0c42c0);
+            
+        
+
+        circle_marker_b8773d9c4c111b0f6b419c4eba3a4043.bindPopup(popup_f54868e3c4578d30d6a90f5729c4b155)
+        ;
+
+        
+    
+    
+            var circle_marker_d48cfa9675f506aef5c1ef29cecd47ef = L.circleMarker(
+                [15.944125474918339, 108.48043994528506],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_0ee482deb952550e515dff9a159d90dd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_73cf6448bca2a49c313c3fa8bb9f1053 = $(`<div id="html_73cf6448bca2a49c313c3fa8bb9f1053" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 15.9441, 108.4804<br>River: 41295526<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_0ee482deb952550e515dff9a159d90dd.setContent(html_73cf6448bca2a49c313c3fa8bb9f1053);
+            
+        
+
+        circle_marker_d48cfa9675f506aef5c1ef29cecd47ef.bindPopup(popup_0ee482deb952550e515dff9a159d90dd)
+        ;
+
+        
+    
+    
+            var circle_marker_bab6a82ad85ad3fc5cc935e881a069f7 = L.circleMarker(
+                [16.00022215090664, 108.54505750049258],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+        
+    
+        var popup_e5ca652e9ae809082b9fb71f92f8b71d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_87aae6628726bcc9dacacec77df0e837 = $(`<div id="html_87aae6628726bcc9dacacec77df0e837" style="width: 100.0%; height: 100.0%;">Region: Vietnam<br>Coords: 16.0002, 108.5451<br>River: 41294468<br>Dist: 0.0 km<br>Time: 0.0-0.0 days</div>`)[0];
+                popup_e5ca652e9ae809082b9fb71f92f8b71d.setContent(html_87aae6628726bcc9dacacec77df0e837);
+            
+        
+
+        circle_marker_bab6a82ad85ad3fc5cc935e881a069f7.bindPopup(popup_e5ca652e9ae809082b9fb71f92f8b71d)
+        ;
+
+        
+    
+    
+            var layer_control_238c8a352c5210bf9b4a7a17eef2e5e8_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_e833ed80cd814c31c31165ee6e64e91b,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_238c8a352c5210bf9b4a7a17eef2e5e8 = L.control.layers(
+                layer_control_238c8a352c5210bf9b4a7a17eef2e5e8_layers.base_layers,
+                layer_control_238c8a352c5210bf9b4a7a17eef2e5e8_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_f9099b388ac5bc52df8b6ebed493802d);
+
+        
+</script>
+</html>
